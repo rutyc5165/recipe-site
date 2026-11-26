@@ -1,0 +1,83 @@
+body {
+    color: rgb(17, 15, 15);
+    background-color: rgba(180, 76, 158, 0.829);
+    box-shadow: 0 2px 8px rgb(174, 171, 171);
+
+}
+
+h2 {
+    color: rgb(22, 109, 109);
+}
+
+#recipe-title {
+    color: rgb(33, 33, 171);
+    font-size: 40px;
+}
+
+.highlight {
+    color: cornflowerblue;
+}
+
+.intro {
+    color: rgb(36, 39, 179);
+    width: 20px;
+}
+
+.block {
+    background-color: white;
+    width: 700px;
+    box-shadow: 0 2px 8px rgb(105, 104, 104);
+
+}
+
+
+#main-image {
+    width: 400px;
+    box-shadow: 10px 10px 60px rgb(43, 14, 183);
+}
+
+#info-table {
+    width: 100%;
+}
+
+.side-image {
+    height: 200px;
+    width: 200px;
+}
+
+#nav a:hover {
+    color: rgb(15, 159, 184);
+}
+
+.block:hover {
+    box-shadow: 0 2px 8px rgb(95, 6, 136);
+}
+
+.ingredients-list li:first-child {
+    color: rgb(9, 58, 121);
+}
+
+tbody tr :hover {
+    color: rgb(5, 89, 100);
+}
+
+.ingredients-list li::before {
+    content: "$ ";
+    color: rgb(196, 20, 158);
+}
+
+#page-footer p::before {
+    content: "©";
+}
+
+.container {
+    width: 900px;
+}
+
+/*
+תשובה א: עדיף לכתוב סלקטור אחד של קלאס
+כי אני מעדיפה לכולם את אותה מטרה בדיוק - אותו הצבע לכולם.
+
+תשובה ב: התמונה השתנתה
+כדי למנוע הייתי מגדירה רק רוחב ושמה התאמה אוטומטית לגובה.
+*/
